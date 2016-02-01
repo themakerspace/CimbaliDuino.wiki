@@ -4,6 +4,8 @@ On right hand button push the group head solenoid is to be activated and the pum
 
 Counting of the shot time is also to be sent to the display regardless of which button push is selected.
 
+Would also like a pre-infusion option (with time duration set in the Menu Display interface). This feature will allow for a soft flow of water through the group head for a specified amount of time before the pump is engaged to full pressure.
+
 **Boiler Fill:**
 
 The boiler fill probe is to monitor the boiler level and on dropping below a certain level then calls for water from the pump. However it can't pull water to fill the boiler while the group head button is active and pulling a shot as this effects the flow rate to the group head.
@@ -36,4 +38,26 @@ When the left button is pushed momentarily it will then cycle to a 2nd display t
 
 Boiler Temp - The boiler temperature is to be able to be set in the menu option.
 
-Thats about all I can think of for now, but sure Russell will be able to add anything I've missed.
+Pre-infusion - Setting to determine the timeframe of the soft infusion before the pump is fully activated
+
+
+
+**Pin Outs:**
+
+Outputs
+
+Lcd 
+Pump run
+Fill sol 
+Group head sol
+Left button output
+Right button output 
+Boiler relay
+
+Inputs
+
+Flow meter
+Left button 
+Right button
+Temp analog
+Boiler fill probe analog 
